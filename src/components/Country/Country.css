@@ -1,0 +1,16 @@
+.country {
+  border: 2px solid skyblue;
+  margin: 6px;
+  padding: 10px;
+  max-width: min-content;
+  min-width: 320px;
+  overflow-wrap: break-word;
+  border-radius: 20px;
+  max-height: 400px;
+  overflow-y: scroll;
+  scrollbar-width: none;
+}
+.country-visited {
+  border: 2px solid rebeccapurple;
+  background-color: black;
+}
